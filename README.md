@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" alt="Sudesh Pranav — Aspiring Software and AI Engineer" width="100%"/></p>
+<p align="center"><img src="./assets/blue-web-motion.gif" alt="Sudesh Pranav — Aspiring Software and AI Engineer" width="100%"/></p>
 
 <p align="center"><strong>Python · Machine Learning · Google Cloud · Building Real-World Projects</strong></p>
 
