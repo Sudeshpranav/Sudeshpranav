@@ -4,8 +4,8 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sudesh-pranav-351789342/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin"/></a>
-<a href="https://sudeshpranav.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore-6956B8?style=for-the-badge&amp;logo=githubpages"/></a>
-<img alt="Open to internships" src="https://img.shields.io/badge/Open_to-Internships-167D72?style=for-the-badge"/>
+<a href="https://sudeshpranav.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&amp;logo=githubpages"/></a>
+<img alt="Open to internships" src="https://img.shields.io/badge/Open_to-Internships-0369A1?style=for-the-badge"/>
 </p>
 
 ## About me
